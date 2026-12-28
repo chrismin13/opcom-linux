@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opcom-linux"
+version = "0.1.0"
+description = "Zero-dependency Linux driver, ISO-TP/KWP transport, and capture tools for OP-COM USB V2 (FT232R + PIC18F458) CAN interfaces"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["opcom_linux*"]
